@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Mi página</title>
+	<style>
+		.button-demo { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0; }
+		.btn { padding: 10px 16px; border: 1px solid transparent; border-radius: 6px; color: #fff; font: 600 15px system-ui, sans-serif; cursor: pointer; transition: filter .15s, transform .15s; }
+		.btn { display: inline-block; text-decoration: none; }
+		.btn:hover { filter: brightness(.9); transform: translateY(-2px); }
+		.btn:active { transform: translateY(0) scale(.98); }
+		.btn:focus-visible { outline: 3px solid #222; outline-offset: 3px; }
+		.btn-primary { background: #0d6efd; }
+		.btn-secondary { background: #6c757d; }
+		.btn-success { background: #198754; }
+		.btn-danger { background: #dc3545; }
+		.btn-warning { background: #ffc107; color: #212529; }
+		#button-feedback { min-height: 1.5em; }
+		.alert { margin: 20px 0; padding: 16px; border: 1px solid #b6effb; border-radius: 6px; }
+		.alert-info { background: #cff4fc; color: #055160; }
+		.card { width: 18rem; max-width: 100%; margin: 20px 0; overflow: hidden; border: 1px solid rgba(0, 0, 0, .175); border-radius: 6px; background: #fff; box-shadow: 0 2px 6px rgba(0, 0, 0, .08); }
+		.card-img { display: block; width: 100%; height: auto; }
+		.card-body { padding: 16px; }
+		.card-title { margin: 0 0 12px; font-size: 20px; }
+		.card-text { margin: 0 0 16px; color: #51565b; line-height: 1.5; }
+		.card-header, .card-footer { padding: 12px 16px; background: #f7f7f7; color: #51565b; }
+		.card-header { border-bottom: 1px solid rgba(0, 0, 0, .125); }
+		.card-footer { border-top: 1px solid rgba(0, 0, 0, .125); }
+	</style>
+</head>
+<body>
+	<header>
+		<h1>Mi página</h1>
+		<nav aria-label="Navegación principal">
+			<a href="#inicio">Inicio</a>
+			<a href="#contenido">Contenido</a>
+			<a href="#botones">Botones de prueba</a>
+			<a href="#alertas">Alertas</a>
+			<a href="#tarjeta">Tarjeta</a>
+	</nav>
+	</header>
+
+	<main id="inicio">
+		<section id="contenido">
+			<h2>Contenido principal</h2>
+			<p>Escribe aquí el contenido de tu página.</p>
+		</section>
+
+		<section id="botones">
+			<h2>Ejemplo de botones</h2>
+			<div class="button-demo" aria-label="Muestra interactiva de botones">
+				<button class="btn btn-primary" type="button">Primario</button>
+				<button class="btn btn-secondary" type="button">Secundario</button>
+				<button class="btn btn-success" type="button">Éxito</button>
+				<button class="btn btn-danger" type="button">Peligro</button>
+				<button class="btn btn-warning" type="button">Advertencia</button>
+			</div>
+			<p id="button-feedback" role="status" aria-live="polite">Haz clic en un botón para probarlo.</p>
+		</section>
+
+		<section class="alert-section" id="alertas" aria-labelledby="alerts-title">
+			<h2 id="alerts-title">Alertas (Alerts)</h2>
+			<div class="alert alert-info" role="alert">Aquí tienes información adicional.</div>
+		</section>
+
+		<section id="tarjeta" aria-labelledby="card-section-title">
+			<h2 id="card-section-title">Tarjeta</h2>
+			<article class="card">
+				<div class="card-header">Encabezado</div>
+				<img src="media/WhatsApp%20Image%202026-11-19%20at%208.23.48%20AM.jpeg" class="card-img" alt="Persona asomándose de un cofre de cartón frente a una planta frondosa">
+				<div class="card-body">
+					<h3 class="card-title">Easter egg</h3>
+					<p class="card-text">Momo</p>
+					<a href="#contenido" class="btn btn-primary">Leer más</a>
+				</div>
+				<div class="card-footer">Pie de la tarjeta</div>
+			</article>
+		</section>
+	</main>
+
+	<footer>
+		<p>&copy; 2026 Mi página</p>
+	</footer>
+	<script>
+		document.querySelectorAll(".button-demo .btn").forEach((button) => {
+			button.addEventListener("click", () => {
+				document.querySelector("#button-feedback").textContent = `Hiciste clic en el botón ${button.textContent}.`;
+			});
+		});
+	</script>
+</body>
+</html>

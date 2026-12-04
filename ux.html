@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Conoce la experiencia de usuario de Route 66 Diner: una visita sencilla, cómoda y accesible.">
+	<meta property="og:type" content="website">
+	<meta property="og:locale" content="es_MX">
+	<meta property="og:site_name" content="Route 66 Diner">
+	<meta property="og:title" content="Experiencia de usuario | Route 66 Diner">
+	<meta property="og:description" content="Una experiencia sencilla, cómoda y accesible en Route 66 Diner.">
+	<title>Experiencia de usuario | Route 66 Diner</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css">
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+</head>
+<body>
+	<div class="container">
+		<header class="site-header navbar navbar-expand-xl">
+			<a class="brand navbar-brand" href="index.html#inicio" aria-label="Route 66 Diner, inicio">
+				<span class="brand-mark">R<span>66</span></span>
+				<span class="brand-name">ROUTE 66<small>DINER & GRILL</small></span>
+			</a>
+			<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#site-navigation" aria-controls="site-navigation" aria-expanded="false" aria-label="Abrir navegación">
+				<span class="navbar-toggler-icon"></span>
+			</button>
+			<div class="collapse navbar-collapse" id="site-navigation">
+				<nav class="main-nav navbar-nav ms-xl-auto" aria-label="Navegación principal">
+					<a class="nav-link" href="index.html#platillos">Platillos</a>
+					<a class="nav-link" href="menu.html">Menú completo</a>
+					<a class="nav-link" href="catalogo2.html">catalogo2.html</a>
+					<a class="nav-link" href="ux.html" aria-current="page">Experiencia de usuario</a>
+					<a class="nav-link" href="prueba2.html">Prueba2</a>
+					<a class="nav-link" href="responsive.html">Responsive</a>
+					<a class="nav-link" href="index.html#promotions-modal">Promociones</a>
+					<a class="nav-link" href="index.html#bebidas">Bebidas</a>
+					<a class="nav-link" href="index.html#ubicaciones">Ubicaciones</a>
+					<a class="nav-link" href="index.html#horarios">Horarios</a>
+				</nav>
+				<div class="header-actions d-flex align-items-center gap-2 ms-xl-3">
+					<a class="header-cta" href="index.html#ubicaciones">Encuéntranos <span aria-hidden="true">↗</span></a>
+				</div>
+			</div>
+		</header>
+		<div class="flag-garland" aria-hidden="true">
+			<span class="mini-flag"></span><span class="mini-flag"></span><span class="mini-flag"></span>
+			<span class="mini-flag"></span><span class="mini-flag"></span><span class="mini-flag"></span>
+			<span class="mini-flag"></span><span class="mini-flag"></span><span class="mini-flag"></span>
+		</div>
+
+		<main>
+			<section class="menu-page-hero" aria-labelledby="ux-page-title">
+				<p class="eyebrow"><span></span> Cada detalle cuenta</p>
+				<h1 id="ux-page-title">EXPERIENCIA DE USUARIO</h1>
+				<p>Queremos que encontrar algo rico, conocer nuestras opciones y planear tu visita sea fácil desde el primer momento.</p>
+				<div class="menu-page-actions">
+					<a class="button button-primary" href="index.html#platillos">Explorar el menú <span aria-hidden="true">↗</span></a>
+				</div>
+			</section>
+
+			<section class="section-wrap" aria-labelledby="ux-principles-title">
+				<div class="section-heading">
+					<div><p class="eyebrow">Una visita sin complicaciones</p><h2 id="ux-principles-title">PENSADO PARA TI</h2></div>
+				</div>
+				<div class="menu-page-grid">
+					<article class="menu-page-item">
+						<div><h3>Todo a la mano</h3><p>Consulta el menú, las promociones y nuestras bebidas desde la navegación principal.</p><strong>01</strong></div>
+					</article>
+					<article class="menu-page-item">
+						<div><h3>Fácil de explorar</h3><p>Encuentra información clara para elegir tus platillos y planear tu próxima visita.</p><strong>02</strong></div>
+					</article>
+					<article class="menu-page-item">
+						<div><h3>Donde estés</h3><p>La página se adapta a pantallas grandes y pequeñas para acompañarte en cualquier dispositivo.</p><strong>03</strong></div>
+					</article>
+				</div>
+			</section>
+
+			<section class="section-wrap experience-feedback" aria-labelledby="experience-feedback-title">
+				<div class="section-heading">
+					<div><p class="eyebrow">Tu opinión nos ayuda a mejorar</p><h2 id="experience-feedback-title">CUÉNTANOS TU EXPERIENCIA</h2></div>
+				</div>
+				<form class="experience-form">
+					<div class="experience-field">
+						<label for="visitor-name">¿Cuál es tu nombre?</label>
+						<input class="experience-input" id="visitor-name" name="nombre" type="text" autocomplete="name">
+					</div>
+
+					<fieldset class="experience-field">
+						<legend>¿Qué te pareció el servicio?</legend>
+						<div class="experience-options">
+							<label><input type="radio" name="servicio" value="malo" required> Malo</label>
+							<label><input type="radio" name="servicio" value="regular"> Regular</label>
+							<label><input type="radio" name="servicio" value="bueno"> Bueno</label>
+							<label><input type="radio" name="servicio" value="excelente"> Excelente</label>
+						</div>
+					</fieldset>
+
+					<div class="experience-field">
+						<label for="recommendation">¿Nos recomendarías?</label>
+						<select class="experience-input" id="recommendation" name="recomendacion" required>
+							<option value="" selected disabled>Selecciona una opción</option>
+							<option value="si">Sí</option>
+							<option value="no">No</option>
+						</select>
+					</div>
+
+					<fieldset class="experience-field">
+						<legend>¿Qué consumiste?</legend>
+						<div class="experience-options">
+							<label><input type="checkbox" name="consumo" value="entradas"> Entradas</label>
+							<label><input type="checkbox" name="consumo" value="plato-fuerte"> Plato fuerte</label>
+							<label><input type="checkbox" name="consumo" value="postres"> Postres</label>
+							<label><input type="checkbox" name="consumo" value="bebidas"> Bebidas</label>
+						</div>
+					</fieldset>
+
+					<div class="experience-field">
+						<label for="experience-comments">Cuéntanos más sobre tu experiencia</label>
+						<textarea class="experience-input" id="experience-comments" name="comentarios" rows="5"></textarea>
+					</div>
+
+					<fieldset class="experience-field">
+						<legend>¿Cuántas estrellas le darías a tu experiencia?</legend>
+						<div class="experience-rating">
+							<input id="rating-5" type="radio" name="calificacion" value="5" required>
+							<label for="rating-5"><span aria-hidden="true">★</span><span class="visually-hidden">5 estrellas</span></label>
+							<input id="rating-4" type="radio" name="calificacion" value="4">
+							<label for="rating-4"><span aria-hidden="true">★</span><span class="visually-hidden">4 estrellas</span></label>
+							<input id="rating-3" type="radio" name="calificacion" value="3">
+							<label for="rating-3"><span aria-hidden="true">★</span><span class="visually-hidden">3 estrellas</span></label>
+							<input id="rating-2" type="radio" name="calificacion" value="2">
+							<label for="rating-2"><span aria-hidden="true">★</span><span class="visually-hidden">2 estrellas</span></label>
+							<input id="rating-1" type="radio" name="calificacion" value="1">
+							<label for="rating-1"><span aria-hidden="true">★</span><span class="visually-hidden">1 estrella</span></label>
+						</div>
+					</fieldset>
+				</form>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<a class="brand footer-brand" href="index.html#inicio"><span class="brand-mark">R<span>66</span></span><span class="brand-name">ROUTE 66<small>DINER & GRILL</small></span></a>
+			<p>Buen provecho. Nos vemos pronto.</p>
+			<span>© 2026 Route 66 Diner</span>
+		</footer>
+	</div>
+</body>
+</html>

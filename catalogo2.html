@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Explora las categorías del menú de Route 66 Diner: hamburguesas, BBQ, sándwiches, pizza, guarniciones y malteadas.">
+	<title>Catálogo de categorías | Route 66 Diner</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css">
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+</head>
+<body>
+	<div class="container">
+		<header class="site-header navbar navbar-expand-xl">
+			<a class="brand navbar-brand" href="index.html#inicio" aria-label="Route 66 Diner, inicio">
+				<span class="brand-mark">R<span>66</span></span>
+				<span class="brand-name">ROUTE 66<small>DINER &amp; GRILL</small></span>
+			</a>
+			<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#site-navigation" aria-controls="site-navigation" aria-expanded="false" aria-label="Abrir navegación">
+				<span class="navbar-toggler-icon"></span>
+			</button>
+			<div class="collapse navbar-collapse" id="site-navigation">
+				<nav class="main-nav navbar-nav ms-xl-auto" aria-label="Navegación principal">
+					<a class="nav-link" href="index.html#platillos">Platillos</a>
+					<a class="nav-link" href="menu.html">Menú completo</a>
+					<a class="nav-link" href="catalogo2.html" aria-current="page">catalogo2.html</a>
+					<a class="nav-link" href="ux.html">Experiencia de usuario</a>
+					<a class="nav-link" href="responsive.html">Responsive</a>
+					<a class="nav-link" href="index.html#promotions-modal">Promociones</a>
+					<a class="nav-link" href="index.html#bebidas">Bebidas</a>
+					<a class="nav-link" href="index.html#ubicaciones">Ubicaciones</a>
+				</nav>
+				<div class="header-actions d-flex align-items-center gap-2 ms-xl-3">
+					<a class="header-cta" href="index.html#ubicaciones">Encuéntranos <span aria-hidden="true">↗</span></a>
+				</div>
+			</div>
+		</header>
+		<div class="flag-garland" aria-hidden="true">
+			<span class="mini-flag"></span><span class="mini-flag"></span><span class="mini-flag"></span>
+			<span class="mini-flag"></span><span class="mini-flag"></span><span class="mini-flag"></span>
+			<span class="mini-flag"></span><span class="mini-flag"></span><span class="mini-flag"></span>
+		</div>
+
+		<main>
+			<section class="menu-page-hero" aria-labelledby="catalog-page-title">
+				<p class="eyebrow"><span></span> Algo bueno para cada antojo</p>
+				<h1 id="catalog-page-title">CATÁLOGO DE LA RUTA</h1>
+				<p>Recorre las categorías de Route 66 Diner y encuentra tu próximo clásico favorito.</p>
+				<div class="menu-page-actions">
+					<a class="button button-primary" href="#catalog-categories">Explorar categorías <span aria-hidden="true">↓</span></a>
+					<a class="button daily-specials-trigger" href="menu.html">Ver menú completo <span aria-hidden="true">↗</span></a>
+				</div>
+			</section>
+
+			<section class="catalog-page-content section-wrap" id="catalog-categories" aria-labelledby="catalog-categories-title">
+				<div class="section-heading">
+					<div><p class="eyebrow">Hecho al momento</p><h2 id="catalog-categories-title">ELIGE TU ANTOJO</h2></div>
+				</div>
+				<p class="catalog-page-intro">Desde la parrilla hasta el postre, nuestras categorías reúnen sabores clásicos, porciones generosas e ingredientes preparados con cuidado.</p>
+				<div class="row g-4">
+					<div class="col-12 col-sm-6 col-lg-4">
+						<article class="catalog-card h-100">
+							<img src="media/burger.jpg" alt="Hamburguesa de Route 66 con queso y vegetales" loading="lazy">
+							<div class="catalog-card-copy"><p class="eyebrow">A la parrilla</p><h3>Hamburguesas</h3><p>Carne a la parrilla, queso y los sabores favoritos de la casa.</p></div>
+						</article>
+					</div>
+					<div class="col-12 col-sm-6 col-lg-4">
+						<article class="catalog-card h-100">
+							<img src="media/bbq-ribs.jpg" alt="Costillas BBQ glaseadas con guarnición" loading="lazy">
+							<div class="catalog-card-copy"><p class="eyebrow">Cocción lenta</p><h3>BBQ</h3><p>Costillas y carnes ahumadas con salsa de la casa.</p></div>
+						</article>
+					</div>
+					<div class="col-12 col-sm-6 col-lg-4">
+						<article class="catalog-card h-100">
+							<img src="media/club-sandwich.jpg" alt="Club sandwich tostado con pollo y tocino" loading="lazy">
+							<div class="catalog-card-copy"><p class="eyebrow">Un clásico del diner</p><h3>Sándwiches</h3><p>Pan tostado y combinaciones abundantes para cualquier hora.</p></div>
+						</article>
+					</div>
+					<div class="col-12 col-sm-6 col-lg-4">
+						<article class="catalog-card h-100">
+							<img src="media/pizza.jpg" alt="Pizza de pepperoni recién horneada" loading="lazy">
+							<div class="catalog-card-copy"><p class="eyebrow">Recién horneada</p><h3>Pizzas</h3><p>Masa dorada, mozzarella y sabores para compartir.</p></div>
+						</article>
+					</div>
+					<div class="col-12 col-sm-6 col-lg-4">
+						<article class="catalog-card h-100">
+							<img src="media/fries.jpg" alt="Papas fritas doradas de la casa" loading="lazy">
+							<div class="catalog-card-copy"><p class="eyebrow">Para acompañar</p><h3>Guarniciones</h3><p>Papas crujientes y acompañamientos para completar tu combo.</p></div>
+						</article>
+					</div>
+					<div class="col-12 col-sm-6 col-lg-4">
+						<article class="catalog-card h-100">
+							<img src="media/milkshake.jpg" alt="Malteada espesa de la casa" loading="lazy">
+							<div class="catalog-card-copy"><p class="eyebrow">El toque dulce</p><h3>Malteadas</h3><p>Malteadas espesas preparadas al momento en sabores clásicos.</p></div>
+						</article>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<a class="brand footer-brand" href="index.html#inicio" aria-label="Route 66 Diner, inicio">
+				<span class="brand-mark">R<span>66</span></span>
+				<span class="brand-name">ROUTE 66<small>DINER &amp; GRILL</small></span>
+			</a>
+			<p>Buen provecho. Nos vemos pronto.</p>
+			<span>© 2026 Route 66 Diner</span>
+		</footer>
+	</div>
+</body>
+</html>
